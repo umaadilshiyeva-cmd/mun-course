@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Курс «Модель ООН»</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1>Курс по Модели ООН для школьников 13–18 лет</h1>
+    <p>Развиваем навыки дипломатии, публичных выступлений и критического мышления</p>
+    <a href="#form" class="btn">Оставить заявку</a>
+</header>
+
+<section class="section">
+    <h2>О курсе</h2>
+    <p>
+        Этот курс — практическое погружение в формат Модели ООН.
+        Участники изучают международные отношения, учатся аргументировать,
+        выступать публично и работать в команде.
+    </p>
+</section>
+
+<section class="section light">
+    <h2>Для кого этот курс</h2>
+    <ul>
+        <li>Ученики 8–11 классов</li>
+        <li>Те, кто хочет усилить портфолио для поступления</li>
+        <li>Школьники, интересующиеся международными отношениями</li>
+        <li>Те, кто хочет уверенно выступать и отстаивать свою позицию</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>Программа курса</h2>
+    <ol>
+        <li>Что такое ООН и Модель ООН</li>
+        <li>Страны, комитеты и повестка</li>
+        <li>Исследование и позиция страны</li>
+        <li>Публичные выступления и дебаты</li>
+        <li>Дипломатия и написание резолюций</li>
+        <li>Финальная симуляция ООН</li>
+    </ol>
+</section>
+
+<section class="section light">
+    <h2>Формат обучения</h2>
+    <p>
+        📚 Короткие видео-лекции<br>
+        💬 Живые онлайн-сессии с ментором<br>
+        🤝 Работа в командах<br>
+        🌍 Финальная симуляция Модели ООН<br>
+        📄 Сертификат по окончании курса
+    </p>
+</section>
+
+<section class="section" id="form">
+    <h2>Оставить заявку</h2>
+    <form>
+        <input type="text" placeholder="Имя" required>
+        <input type="number" placeholder="Возраст" required>
+        <input type="tel" placeholder="Телефон / WhatsApp" required>
+        <button type="submit">Отправить</button>
+    </form>
+    <p class="note">
+        После отправки заявки мы свяжемся с вами и расскажем детали курса.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Курс «Модель ООН». Все права защищены.</p>
+</footer>
+
+</body>
+</html>
